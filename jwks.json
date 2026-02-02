@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "e": "AQAB",
+      "kid": "healthguide-key-1",
+      "kty": "RSA",
+      "n": "3mv0hfnqJdZNIFtMRqevUZgbLpv0lh6IjPNvMWTIYpqhYgcCB6H8O-mKLty1GEHydlVzCNNezTC7UPuMFrRhgob3ohkHah0Lms0bOnO85vDuDX2YCd4KHWpaxW3yimuAkMZ-9m2eBLJr8FrHCZa8_Sq2kcO3QlkP97mW1YDDq00zsxJG8Ct0h76fuPduBTOrP6q6DSms20d00YZCkNNAu6xa-MNdprckUxNv_ZFkg0zxcccM4Ckp6dUTYP6ZMGFm8q64gCXwvqsBDxld-ldPpI7dw5zWfCINAyydgKiwchZioPGbVgZluNQr8QzYAfolu0XBo9afO06NPlZ4loKYEw",
+      "use": "sig",
+      "alg": "RS384"
+    }
+  ]
+}

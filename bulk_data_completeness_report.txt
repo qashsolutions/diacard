@@ -1,0 +1,119 @@
+================================================================================
+HEALTHGUIDE DATA COMPLETENESS AUDIT
+SMART Bulk FHIR Dataset (1000-patient sample)
+Generated: 2026-02-02 05:06:03 UTC
+================================================================================
+
+SUMMARY
+-------
+Total Patients in Dataset: 1144
+Diabetic Patients Found: 208
+Patients Exported to CSV: 208
+Diabetic Retinopathy: 24
+Prior CV Events: 28
+
+
+================================================================================
+VARIABLE AVAILABILITY
+================================================================================
+
+DEMOGRAPHICS:
+| Variable                  | Patients with Data | % Available | Notes                |
+|---------------------------|--------------------|-------------|----------------------|
+| Age (birthDate)           |    208 / 208       |      100.0% |                      |
+| Sex (gender)              |    208 / 208       |      100.0% |                      |
+| Race                      |    208 / 208       |      100.0% |                      |
+| Ethnicity                 |    208 / 208       |      100.0% |                      |
+
+KIDNEY FUNCTION:
+| Variable                  | Patients with Data | % Available | Notes                |
+|---------------------------|--------------------|-------------|----------------------|
+| eGFR                      |    205 / 208       |       98.6% | LOINC 33914-3,77147- |
+| Serum Creatinine          |    157 / 208       |       75.5% | LOINC 2160-0         |
+| UACR                      |     82 / 208       |       39.4% | LOINC 14959-1,9318-7 |
+| Urine Albumin             |      0 / 208       |        0.0% | LOINC 14957-5        |
+| Urine Creatinine          |      0 / 208       |        0.0% | LOINC 2161-8         |
+| Serum Albumin             |    114 / 208       |       54.8% | LOINC 1751-7         |
+| Cystatin-C                |      0 / 208       |        0.0% | LOINC 33863-2        |
+
+GLYCEMIC CONTROL:
+| Variable                  | Patients with Data | % Available | Notes                |
+|---------------------------|--------------------|-------------|----------------------|
+| HbA1c                     |    175 / 208       |       84.1% | LOINC 4548-4         |
+
+CARDIOVASCULAR:
+| Variable                  | Patients with Data | % Available | Notes                |
+|---------------------------|--------------------|-------------|----------------------|
+| Systolic BP               |    208 / 208       |      100.0% | LOINC 8480-6         |
+| Diastolic BP              |    208 / 208       |      100.0% | LOINC 8462-4         |
+| Total Cholesterol         |    208 / 208       |      100.0% | LOINC 2093-3         |
+| LDL Cholesterol           |    208 / 208       |      100.0% | LOINC 13457-7,18262- |
+| HDL Cholesterol           |    208 / 208       |      100.0% | LOINC 2085-9         |
+| Triglycerides             |    208 / 208       |      100.0% | LOINC 2571-8         |
+
+HEMATOLOGY:
+| Variable                  | Patients with Data | % Available | Notes                |
+|---------------------------|--------------------|-------------|----------------------|
+| Hemoglobin                |    208 / 208       |      100.0% | LOINC 718-7          |
+
+OTHER:
+| Variable                  | Patients with Data | % Available | Notes                |
+|---------------------------|--------------------|-------------|----------------------|
+| BMI                       |    208 / 208       |      100.0% | LOINC 39156-5        |
+| Smoking Status            |    208 / 208       |      100.0% | LOINC 72166-2        |
+| Diabetes Onset Date       |    208 / 208       |      100.0% | Condition.onset      |
+
+================================================================================
+MEDICATION COVERAGE
+================================================================================
+
+| Medication Class          |    Patients on Med |  % Coverage |
+|---------------------------|--------------------|-------------|
+| ACE-i or ARB              |    128 / 208       |       61.5% |
+| SGLT2 inhibitor           |      0 / 208       |        0.0% |
+| GLP-1 agonist             |      0 / 208       |        0.0% |
+| Statin                    |    108 / 208       |       51.9% |
+| Metformin                 |     42 / 208       |       20.2% |
+| Insulin                   |    121 / 208       |       58.2% |
+
+================================================================================
+RISK MODEL FEASIBILITY
+================================================================================
+
+Based on data availability, can we run these validated models?
+
+KFRE 4-variable
+  Required: Age, Sex, eGFR, UACR
+  Patients with ALL required: 82 / 208 (39.4%)
+  Feasibility: LOW
+
+UKPDS Risk Engine
+  Required: Age, DM Duration, Sex, HbA1c, SBP, Total Chol, HDL
+  Patients with ALL required: 175 / 208 (84.1%)
+  Feasibility: HIGH
+
+ASCVD Risk Calculator
+  Required: Age, Sex, Race, Total Chol, HDL, SBP, Smoking
+  Patients with ALL required: 208 / 208 (100.0%)
+  Feasibility: HIGH
+
+Simple DKD Risk Score
+  Required: Age, eGFR (or Creatinine), HbA1c, BP
+  Patients with ALL required: 173 / 208 (83.2%)
+  Feasibility: HIGH
+
+================================================================================
+RECOMMENDATIONS
+================================================================================
+
+Based on data availability:
+
+1. CONDITIONAL KFRE: eGFR available (99%) but UACR limited (39%). Flag 'order UACR' for missing patients.
+2. IMPLEMENT Simple DKD Score: HbA1c (84%) and BP (100%) broadly available.
+3. Use CKD-EPI equation to calculate eGFR from serum creatinine when direct eGFR is missing.
+4. Calculate UACR from Urine Albumin + Urine Creatinine when direct UACR is absent.
+5. DATA GAPS to flag as 'order this test' alerts: Urine Albumin (0.0%), Urine Creatinine (0.0%), Cystatin-C (0.0%), UACR (39.4%)
+
+================================================================================
+END OF REPORT
+================================================================================

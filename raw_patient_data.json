@@ -1,0 +1,202 @@
+[
+  {
+    "patient_id": "erXuFYUfucBZaryVksYEcMg3",
+    "demographics": {
+      "age": true,
+      "sex": true,
+      "race": true,
+      "ethnicity": true
+    },
+    "observations": {
+      "eGFR": false,
+      "Serum Creatinine": false,
+      "UACR": false,
+      "Urine Albumin": false,
+      "Urine Creatinine": false,
+      "HbA1c": true,
+      "Total Cholesterol": false,
+      "LDL Cholesterol": false,
+      "HDL Cholesterol": false,
+      "Triglycerides": false,
+      "Hemoglobin": false,
+      "Serum Albumin": false,
+      "Cystatin-C": false,
+      "Systolic BP": false,
+      "Diastolic BP": false,
+      "BMI": false,
+      "Body Weight": false,
+      "Body Height": false,
+      "Smoking Status": false
+    },
+    "diabetes_onset": false,
+    "medications": {
+      "ACE inhibitor": false,
+      "ARB": false,
+      "SGLT2 inhibitor": false,
+      "GLP-1 agonist": false,
+      "Statin": false,
+      "Metformin": false,
+      "Insulin": false
+    }
+  },
+  {
+    "patient_id": "eIXesllypH3M9tAA5WdJftQ3",
+    "demographics": {
+      "age": true,
+      "sex": true,
+      "race": true,
+      "ethnicity": true
+    },
+    "observations": {
+      "eGFR": false,
+      "Serum Creatinine": false,
+      "UACR": false,
+      "Urine Albumin": false,
+      "Urine Creatinine": false,
+      "HbA1c": false,
+      "Total Cholesterol": false,
+      "LDL Cholesterol": false,
+      "HDL Cholesterol": false,
+      "Triglycerides": false,
+      "Hemoglobin": false,
+      "Serum Albumin": false,
+      "Cystatin-C": false,
+      "Systolic BP": false,
+      "Diastolic BP": false,
+      "BMI": false,
+      "Body Weight": false,
+      "Body Height": false,
+      "Smoking Status": false
+    },
+    "diabetes_onset": false,
+    "medications": {
+      "ACE inhibitor": false,
+      "ARB": false,
+      "SGLT2 inhibitor": false,
+      "GLP-1 agonist": false,
+      "Statin": false,
+      "Metformin": false,
+      "Insulin": false
+    }
+  },
+  {
+    "patient_id": "eq081-VQEgP8drUUqCWzHfw3",
+    "demographics": {
+      "age": true,
+      "sex": true,
+      "race": true,
+      "ethnicity": true
+    },
+    "observations": {
+      "eGFR": false,
+      "Serum Creatinine": false,
+      "UACR": false,
+      "Urine Albumin": false,
+      "Urine Creatinine": false,
+      "HbA1c": false,
+      "Total Cholesterol": false,
+      "LDL Cholesterol": false,
+      "HDL Cholesterol": false,
+      "Triglycerides": false,
+      "Hemoglobin": false,
+      "Serum Albumin": false,
+      "Cystatin-C": false,
+      "Systolic BP": false,
+      "Diastolic BP": false,
+      "BMI": false,
+      "Body Weight": false,
+      "Body Height": false,
+      "Smoking Status": false
+    },
+    "diabetes_onset": false,
+    "medications": {
+      "ACE inhibitor": false,
+      "ARB": false,
+      "SGLT2 inhibitor": false,
+      "GLP-1 agonist": false,
+      "Statin": false,
+      "Metformin": false,
+      "Insulin": false
+    }
+  },
+  {
+    "patient_id": "e0w0LEDCYtfckT6N.CkJKCw3",
+    "demographics": {
+      "age": true,
+      "sex": true,
+      "race": true,
+      "ethnicity": true
+    },
+    "observations": {
+      "eGFR": false,
+      "Serum Creatinine": false,
+      "UACR": false,
+      "Urine Albumin": false,
+      "Urine Creatinine": false,
+      "HbA1c": false,
+      "Total Cholesterol": true,
+      "LDL Cholesterol": false,
+      "HDL Cholesterol": false,
+      "Triglycerides": false,
+      "Hemoglobin": false,
+      "Serum Albumin": false,
+      "Cystatin-C": false,
+      "Systolic BP": false,
+      "Diastolic BP": false,
+      "BMI": false,
+      "Body Weight": false,
+      "Body Height": false,
+      "Smoking Status": false
+    },
+    "diabetes_onset": false,
+    "medications": {
+      "ACE inhibitor": false,
+      "ARB": false,
+      "SGLT2 inhibitor": false,
+      "GLP-1 agonist": false,
+      "Statin": false,
+      "Metformin": false,
+      "Insulin": false
+    }
+  },
+  {
+    "patient_id": "egqBHVfQlt4Bw3XGXoxVxHg3",
+    "demographics": {
+      "age": true,
+      "sex": true,
+      "race": true,
+      "ethnicity": true
+    },
+    "observations": {
+      "eGFR": false,
+      "Serum Creatinine": false,
+      "UACR": false,
+      "Urine Albumin": false,
+      "Urine Creatinine": false,
+      "HbA1c": false,
+      "Total Cholesterol": false,
+      "LDL Cholesterol": false,
+      "HDL Cholesterol": false,
+      "Triglycerides": false,
+      "Hemoglobin": false,
+      "Serum Albumin": false,
+      "Cystatin-C": false,
+      "Systolic BP": false,
+      "Diastolic BP": false,
+      "BMI": false,
+      "Body Weight": false,
+      "Body Height": false,
+      "Smoking Status": false
+    },
+    "diabetes_onset": false,
+    "medications": {
+      "ACE inhibitor": false,
+      "ARB": false,
+      "SGLT2 inhibitor": false,
+      "GLP-1 agonist": false,
+      "Statin": false,
+      "Metformin": false,
+      "Insulin": false
+    }
+  }
+]
